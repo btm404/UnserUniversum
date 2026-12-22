@@ -12,17 +12,22 @@ Wie klein bin ich? Ein Zoom ohne Ende: stufenlos vom Menschen über Erde, Sonnen
 |---------|----------|
 | **Zoom** | Stufenlos über rund 29 Zehnerpotenzen – von 1,75 m bis zum beobachtbaren Universum (etwa 93 Mrd. Lichtjahre) und weiter in die Zone der Hypothesen |
 | **Stationen** | Mensch, höchster Baum, Mount Everest, Reiseflughöhe, ISS, Erde, Mond, Sonne, alle Planeten, Asteroiden- und Kuipergürtel, Heliopause, Voyager 1, Oortsche Wolke, Nachbarsterne, Plejaden, Beteigeuze, Orionnebel, Milchstraße, Magellansche Wolken, Andromeda, Lokale Gruppe, Virgo-Haufen, Laniakea, kosmisches Netz, die größten bekannten Strukturen, Hintergrundstrahlung, beobachtbares Universum, Multiversum (als Hypothese gekennzeichnet) |
+| **Reise** | „Reise abspielen“ fliegt in rund vier Minuten vom Menschen bis an den Rand und zurück; Antippen hält an und lässt weiterlaufen, Pfeile springen zwischen den Stationen, nach „Beenden“ geht es an derselben Stelle weiter |
+| **Räumlicher Blick** | Ab dem Sonnensystem lässt sich die Ansicht drehen und kippen: Sonnensystem, Milchstraße, Galaxien und kosmisches Netz mit Tiefe |
+| **Planeten heute** | Planeten und Mond stehen so zueinander wie am Datum des Geräts; der Zeitraffer lässt sie laufen |
+| **Satelliten** | 16.760 künstliche Satelliten auf berechneten Bahnen, im Zeitraffer bewegt |
+| **Noch kleiner** | Von der Karte „Du“ geht es weiter zu [Unsere Maschinen](https://www.btm404.de/UnsereMaschinen/), bis zum einzelnen Atom |
 | **Infokarten** | Zu jedem Objekt Größe, Entfernung, Lichtlaufzeit und eine Besonderheit; Antippen eines Namens zeigt seine Karte |
 | **Nah ansehen** | Planeten, Mond, Sonne, Sterne, Plejaden, Orionnebel, Schwarzes Loch und Galaxien groß im Bild; Kugeln lassen sich drehen, alles lässt sich vergrößern |
 | **Maßstab** | Bildbreite, Zehnerpotenz, „Licht braucht dafür …“, „Mit 130 km/h …“ und „Wie klein bist Du?“ als Verhältnis mit allen Nullen |
-| **Du bist hier** | Die Mitte der Ansicht ist immer Dein Standort – auch wenn die Erde längst kleiner als ein Lichtpunkt ist |
+| **Du bist hier** | Der goldene Ring zeigt immer Deinen Standort – auch wenn die Erde längst kleiner als ein Lichtpunkt ist |
 | **Chef kommt** | Der rote Knopf oben zeigt sofort eine Tabelle; „Zurück“ oder Esc bringt Dich wieder ins All |
 
 ---
 
 ## Bedienung
 
-Mausrad, zwei Finger, mit einem Finger nach oben wischen (hinaus) oder nach unten (hinein), oder der Regler unter der Ansicht. Tastatur auf der Ansicht: Pfeil nach oben oder Minus zoomt hinaus, Pfeil nach unten oder Plus hinein, Bild auf und ab springen um eine Zehnerpotenz, Pos1 zurück zum Menschen, Ende an den Rand. In der Nahaufnahme dreht Ziehen (oder die Pfeiltasten), zwei Finger, Mausrad oder Plus und Minus ändern die Größe, „Zurück“ oder Esc schließt sie.
+Mausrad, zwei Finger, mit einem Finger nach oben wischen (hinaus) oder nach unten (hinein), oder der Regler unter der Ansicht. Tastatur auf der Ansicht: Pfeil nach oben oder Minus zoomt hinaus, Pfeil nach unten oder Plus hinein, Bild auf und ab springen um eine Zehnerpotenz, Pos1 zurück zum Menschen, Ende an den Rand. Ab dem Sonnensystem dreht seitliches Ziehen (oder Pfeil links und rechts); zwei Finger gemeinsam, die rechte Maustaste oder Umschalt mit Pfeil nach oben und unten kippen. In der Reise: Antippen oder Leertaste für Pause, Pfeile für die Stationen, Esc beendet. In der Nahaufnahme dreht Ziehen (oder die Pfeiltasten), zwei Finger, Mausrad oder Plus und Minus ändern die Größe, „Zurück“ oder Esc schließt sie.
 
 Das Erlebnis läuft ausschließlich im Browser; es wird nichts gespeichert und nichts übertragen.
 
@@ -31,7 +36,8 @@ Das Erlebnis läuft ausschließlich im Browser; es wird nichts gespeichert und n
 ## Annahmen & Grenzen
 
 - Ein reines Erlebnis ohne Wertung und ohne Bestenliste.
-- Abstände sind maßstabsgetreu, die Richtungen frei gewählt – keine aktuellen Planetenstellungen, kein echter Himmelsausschnitt. Himmelskörper, die im richtigen Maßstab kleiner als ein Bildpunkt wären, sind vergrößert gezeichnet; im Sonnensystem und in der Lokalen Gruppe steht das im Bild.
+- Abstände sind maßstabsgetreu. Planeten: genäherte Bahnelemente des JPL (3000 v. Chr. bis 3000 n. Chr.), auf Bruchteile eines Grads genau; Mond: Hauptglieder, auf etwa ein halbes Grad genau. Jenseits des Sonnensystems sind die Richtungen frei gewählt, die Tiefe ist angelegt, nicht vermessen; Sonnensystem und Milchstraße liegen vereinfacht in derselben Ebene.
+- Satelliten: Bahnelemente vom 25.10.2026, gerundet und auf heute hochgerechnet – Verteilung und Höhen stimmen, der einzelne Punkt nicht. Stark vergrößert; der Ort der ISS ist frei gewählt. Himmelskörper, die im richtigen Maßstab kleiner als ein Bildpunkt wären, sind vergrößert gezeichnet; im Sonnensystem und in der Lokalen Gruppe steht das im Bild.
 - Aufnahmen und Karten: Erde, Mond, Merkur, Mars, Jupiter, Saturn, Pluto, Orionnebel, Andromeda, Dreiecksgalaxie, Kleine Magellansche Wolke, fernes Universum. Venus und Neptun sind aus je einer Ansicht zur Kugel ergänzt, die Rückseiten von Mond und Mars gröber, Plutos unbekannter Süden ist aufgefüllt. Wolken der Erde: über Mitteleuropa ausgedünnt, über dem Nordpol ergänzt. Licht, Schatten und Lufthüllen sind berechnet.
 - Berechnete Darstellungen ohne Foto: Landschaft, Uranus, Sonne, Sterne, Plejaden, Schwarzes Loch, Große Magellansche Wolke, Galaxienhaufen, kosmisches Netz, Hintergrundstrahlung, Blasenuniversen. Die Punkte stammen aus einer festen Zahlenfolge (bei jedem Aufruf gleich). Die Milchstraße ist eine Illustration nach Messdaten, kein Foto.
 - Für die größten Strukturen und das beobachtbare Universum gelten heutige Entfernungen; der Raum hat sich ausgedehnt, während das Licht unterwegs war. Unsichere Werte (z. B. Beteigeuze, Herkules-Corona-Borealis-Mauer) stehen mit „etwa“, „unsicher“ oder „umstritten“.
@@ -39,15 +45,15 @@ Das Erlebnis läuft ausschließlich im Browser; es wird nichts gespeichert und n
 - Jenseits des beobachtbaren Universums beginnt die Spekulation: Ob das Universum unendlich ist oder ob es weitere Universen gibt, ist nicht bekannt. Die Seite kennzeichnet diese Zone als „Hypothese – nicht beobachtet“.
 - Immer dunkel, ohne Tag- und Nachtmodus (bewusste Gestaltung).
 
-Quellen (Stand Dezember 2026): NASA Planetary Fact Sheet; NASA zu Voyager 1 (ein Lichttag am 18.11.2026); ESA; Planck-Kollaboration 2018 (Alter des Universums); Tully u. a. 2014 (Laniakea); Gott u. a. 2005 (Sloan Great Wall); Horváth u. a. 2014 (Herkules-Corona-Borealis-Mauer); Lopez u. a. 2021 (Riesenbogen); Böhringer u. a. 2025 (Quipu).
+Quellen (Stand Dezember 2026): NASA Planetary Fact Sheet; JPL, Approximate Positions of the Planets; CelesTrak; NASA zu Voyager 1 (ein Lichttag am 18.11.2026); ESA; Planck-Kollaboration 2018 (Alter des Universums); Tully u. a. 2014 (Laniakea); Gott u. a. 2005 (Sloan Great Wall); Horváth u. a. 2014 (Herkules-Corona-Borealis-Mauer); Lopez u. a. 2021 (Riesenbogen); Böhringer u. a. 2025 (Quipu).
 
 ---
 
 ## Technik
 
 - Eine einzige HTML-Datei, reines HTML/CSS/JavaScript, keine Frameworks.
-- Zeichnung mit WebGL 2 und selbst geschriebenen Shadern, ohne Bibliothek; Beschriftung und Bahnen als Inline-SVG. Ohne WebGL 2 erscheint eine einfachere, gezeichnete Fassung ohne Nahaufnahmen.
-- Alle Bilder sind in die Datei eingebettet (rund 5 MB), deshalb vollständig offline lauffähig. Gezeichnet wird nur bei Bedienung; ist das Gerät zu langsam, sinkt die Auflösung während der Bewegung.
+- Zeichnung mit WebGL 2 und selbst geschriebenen Shadern, ohne Bibliothek; Beschriftung als Inline-SVG. Ohne WebGL 2 erscheint eine einfachere, gezeichnete Fassung ohne Nahaufnahmen, Satelliten und räumlichen Blick.
+- Alle Bilder sind in die Datei eingebettet (rund 5 MB), deshalb vollständig offline lauffähig. Gezeichnet wird nur bei Bedienung, während der Reise und im Zeitraffer; ist das Gerät zu langsam, sinkt die Auflösung während der Bewegung.
 - Keine Cookies, keine Speicherung auf dem Gerät, kein Tracking.
 - Strenge Content Security Policy: Die Seite darf nichts von außen nachladen.
 - Bei „Bewegung reduzieren“ stehen die Sterne still und der Zoom springt ohne Nachlauf.
@@ -78,6 +84,14 @@ Die folgenden Bilder sind nicht Teil der eigenen Rechte. Alle wurden zugeschnitt
 | Dreiecksgalaxie | ESO/Digitized Sky Survey 2. Acknowledgement: Davide De Martin (heic1901f) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Kleine Magellansche Wolke | ESA/Hubble and Digitized Sky Survey 2. Acknowledgements: Davide De Martin (heic0603d) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Fernes Universum | NASA, ESA, and S. Beckwith (STScI) and the HUDF Team (heic0406a) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+---
+
+## Daten Dritter
+
+| Daten | Quelle | Nutzung | Änderung |
+|-------|--------|---------|----------|
+| Bahnelemente der Satelliten | CelesTrak | frei nutzbar mit Nennung | gerundet, Stand 25.10.2026 |
 
 ---
 
